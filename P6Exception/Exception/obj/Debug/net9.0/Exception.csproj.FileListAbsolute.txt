@@ -1,0 +1,14 @@
+D:\FunnyCode\Study\dotNet\P6Exception\Exception\bin\Debug\net9.0\Exception.exe
+D:\FunnyCode\Study\dotNet\P6Exception\Exception\bin\Debug\net9.0\Exception.deps.json
+D:\FunnyCode\Study\dotNet\P6Exception\Exception\bin\Debug\net9.0\Exception.runtimeconfig.json
+D:\FunnyCode\Study\dotNet\P6Exception\Exception\bin\Debug\net9.0\Exception.dll
+D:\FunnyCode\Study\dotNet\P6Exception\Exception\bin\Debug\net9.0\Exception.pdb
+D:\FunnyCode\Study\dotNet\P6Exception\Exception\obj\Debug\net9.0\Exception.GeneratedMSBuildEditorConfig.editorconfig
+D:\FunnyCode\Study\dotNet\P6Exception\Exception\obj\Debug\net9.0\Exception.AssemblyInfoInputs.cache
+D:\FunnyCode\Study\dotNet\P6Exception\Exception\obj\Debug\net9.0\Exception.AssemblyInfo.cs
+D:\FunnyCode\Study\dotNet\P6Exception\Exception\obj\Debug\net9.0\Exception.csproj.CoreCompileInputs.cache
+D:\FunnyCode\Study\dotNet\P6Exception\Exception\obj\Debug\net9.0\Exception.dll
+D:\FunnyCode\Study\dotNet\P6Exception\Exception\obj\Debug\net9.0\refint\Exception.dll
+D:\FunnyCode\Study\dotNet\P6Exception\Exception\obj\Debug\net9.0\Exception.pdb
+D:\FunnyCode\Study\dotNet\P6Exception\Exception\obj\Debug\net9.0\Exception.genruntimeconfig.cache
+D:\FunnyCode\Study\dotNet\P6Exception\Exception\obj\Debug\net9.0\ref\Exception.dll

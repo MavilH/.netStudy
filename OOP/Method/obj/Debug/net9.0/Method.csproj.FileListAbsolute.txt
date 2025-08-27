@@ -1,0 +1,14 @@
+D:\FunnyCode\Study\dotNet\OOP\Method\bin\Debug\net9.0\Method.exe
+D:\FunnyCode\Study\dotNet\OOP\Method\bin\Debug\net9.0\Method.deps.json
+D:\FunnyCode\Study\dotNet\OOP\Method\bin\Debug\net9.0\Method.runtimeconfig.json
+D:\FunnyCode\Study\dotNet\OOP\Method\bin\Debug\net9.0\Method.dll
+D:\FunnyCode\Study\dotNet\OOP\Method\bin\Debug\net9.0\Method.pdb
+D:\FunnyCode\Study\dotNet\OOP\Method\obj\Debug\net9.0\Method.GeneratedMSBuildEditorConfig.editorconfig
+D:\FunnyCode\Study\dotNet\OOP\Method\obj\Debug\net9.0\Method.AssemblyInfoInputs.cache
+D:\FunnyCode\Study\dotNet\OOP\Method\obj\Debug\net9.0\Method.AssemblyInfo.cs
+D:\FunnyCode\Study\dotNet\OOP\Method\obj\Debug\net9.0\Method.csproj.CoreCompileInputs.cache
+D:\FunnyCode\Study\dotNet\OOP\Method\obj\Debug\net9.0\Method.dll
+D:\FunnyCode\Study\dotNet\OOP\Method\obj\Debug\net9.0\refint\Method.dll
+D:\FunnyCode\Study\dotNet\OOP\Method\obj\Debug\net9.0\Method.pdb
+D:\FunnyCode\Study\dotNet\OOP\Method\obj\Debug\net9.0\Method.genruntimeconfig.cache
+D:\FunnyCode\Study\dotNet\OOP\Method\obj\Debug\net9.0\ref\Method.dll

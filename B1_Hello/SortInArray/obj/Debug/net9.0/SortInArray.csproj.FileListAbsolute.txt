@@ -1,0 +1,14 @@
+D:\FunnyCode\Study\dotNet\B1_Hello\SortInArray\bin\Debug\net9.0\SortInArray.exe
+D:\FunnyCode\Study\dotNet\B1_Hello\SortInArray\bin\Debug\net9.0\SortInArray.deps.json
+D:\FunnyCode\Study\dotNet\B1_Hello\SortInArray\bin\Debug\net9.0\SortInArray.runtimeconfig.json
+D:\FunnyCode\Study\dotNet\B1_Hello\SortInArray\bin\Debug\net9.0\SortInArray.dll
+D:\FunnyCode\Study\dotNet\B1_Hello\SortInArray\bin\Debug\net9.0\SortInArray.pdb
+D:\FunnyCode\Study\dotNet\B1_Hello\SortInArray\obj\Debug\net9.0\SortInArray.GeneratedMSBuildEditorConfig.editorconfig
+D:\FunnyCode\Study\dotNet\B1_Hello\SortInArray\obj\Debug\net9.0\SortInArray.AssemblyInfoInputs.cache
+D:\FunnyCode\Study\dotNet\B1_Hello\SortInArray\obj\Debug\net9.0\SortInArray.AssemblyInfo.cs
+D:\FunnyCode\Study\dotNet\B1_Hello\SortInArray\obj\Debug\net9.0\SortInArray.csproj.CoreCompileInputs.cache
+D:\FunnyCode\Study\dotNet\B1_Hello\SortInArray\obj\Debug\net9.0\SortInArray.dll
+D:\FunnyCode\Study\dotNet\B1_Hello\SortInArray\obj\Debug\net9.0\refint\SortInArray.dll
+D:\FunnyCode\Study\dotNet\B1_Hello\SortInArray\obj\Debug\net9.0\SortInArray.pdb
+D:\FunnyCode\Study\dotNet\B1_Hello\SortInArray\obj\Debug\net9.0\SortInArray.genruntimeconfig.cache
+D:\FunnyCode\Study\dotNet\B1_Hello\SortInArray\obj\Debug\net9.0\ref\SortInArray.dll

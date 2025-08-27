@@ -1,0 +1,14 @@
+D:\Education\FunnyCode\Study\dotNet\P13_StaticKeyWord\StaticKeyWord_\bin\Debug\net9.0\StaticKeyWord_.exe
+D:\Education\FunnyCode\Study\dotNet\P13_StaticKeyWord\StaticKeyWord_\bin\Debug\net9.0\StaticKeyWord_.deps.json
+D:\Education\FunnyCode\Study\dotNet\P13_StaticKeyWord\StaticKeyWord_\bin\Debug\net9.0\StaticKeyWord_.runtimeconfig.json
+D:\Education\FunnyCode\Study\dotNet\P13_StaticKeyWord\StaticKeyWord_\bin\Debug\net9.0\StaticKeyWord_.dll
+D:\Education\FunnyCode\Study\dotNet\P13_StaticKeyWord\StaticKeyWord_\bin\Debug\net9.0\StaticKeyWord_.pdb
+D:\Education\FunnyCode\Study\dotNet\P13_StaticKeyWord\StaticKeyWord_\obj\Debug\net9.0\StaticKeyWord_.GeneratedMSBuildEditorConfig.editorconfig
+D:\Education\FunnyCode\Study\dotNet\P13_StaticKeyWord\StaticKeyWord_\obj\Debug\net9.0\StaticKeyWord_.AssemblyInfoInputs.cache
+D:\Education\FunnyCode\Study\dotNet\P13_StaticKeyWord\StaticKeyWord_\obj\Debug\net9.0\StaticKeyWord_.AssemblyInfo.cs
+D:\Education\FunnyCode\Study\dotNet\P13_StaticKeyWord\StaticKeyWord_\obj\Debug\net9.0\StaticKeyWord_.csproj.CoreCompileInputs.cache
+D:\Education\FunnyCode\Study\dotNet\P13_StaticKeyWord\StaticKeyWord_\obj\Debug\net9.0\StaticKeyWord_.dll
+D:\Education\FunnyCode\Study\dotNet\P13_StaticKeyWord\StaticKeyWord_\obj\Debug\net9.0\refint\StaticKeyWord_.dll
+D:\Education\FunnyCode\Study\dotNet\P13_StaticKeyWord\StaticKeyWord_\obj\Debug\net9.0\StaticKeyWord_.pdb
+D:\Education\FunnyCode\Study\dotNet\P13_StaticKeyWord\StaticKeyWord_\obj\Debug\net9.0\StaticKeyWord_.genruntimeconfig.cache
+D:\Education\FunnyCode\Study\dotNet\P13_StaticKeyWord\StaticKeyWord_\obj\Debug\net9.0\ref\StaticKeyWord_.dll

@@ -1,0 +1,14 @@
+D:\FunnyCode\Study\dotNet\P10LINQ\LINQ2\bin\Debug\net9.0\LINQ2.exe
+D:\FunnyCode\Study\dotNet\P10LINQ\LINQ2\bin\Debug\net9.0\LINQ2.deps.json
+D:\FunnyCode\Study\dotNet\P10LINQ\LINQ2\bin\Debug\net9.0\LINQ2.runtimeconfig.json
+D:\FunnyCode\Study\dotNet\P10LINQ\LINQ2\bin\Debug\net9.0\LINQ2.dll
+D:\FunnyCode\Study\dotNet\P10LINQ\LINQ2\bin\Debug\net9.0\LINQ2.pdb
+D:\FunnyCode\Study\dotNet\P10LINQ\LINQ2\obj\Debug\net9.0\LINQ2.GeneratedMSBuildEditorConfig.editorconfig
+D:\FunnyCode\Study\dotNet\P10LINQ\LINQ2\obj\Debug\net9.0\LINQ2.AssemblyInfoInputs.cache
+D:\FunnyCode\Study\dotNet\P10LINQ\LINQ2\obj\Debug\net9.0\LINQ2.AssemblyInfo.cs
+D:\FunnyCode\Study\dotNet\P10LINQ\LINQ2\obj\Debug\net9.0\LINQ2.csproj.CoreCompileInputs.cache
+D:\FunnyCode\Study\dotNet\P10LINQ\LINQ2\obj\Debug\net9.0\LINQ2.dll
+D:\FunnyCode\Study\dotNet\P10LINQ\LINQ2\obj\Debug\net9.0\refint\LINQ2.dll
+D:\FunnyCode\Study\dotNet\P10LINQ\LINQ2\obj\Debug\net9.0\LINQ2.pdb
+D:\FunnyCode\Study\dotNet\P10LINQ\LINQ2\obj\Debug\net9.0\LINQ2.genruntimeconfig.cache
+D:\FunnyCode\Study\dotNet\P10LINQ\LINQ2\obj\Debug\net9.0\ref\LINQ2.dll

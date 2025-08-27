@@ -1,0 +1,11 @@
+D:\Education\FunnyCode\Study\dotNet\P11_OOP\TestLibrary\bin\Debug\net9.0\TestLibrary.deps.json
+D:\Education\FunnyCode\Study\dotNet\P11_OOP\TestLibrary\bin\Debug\net9.0\TestLibrary.dll
+D:\Education\FunnyCode\Study\dotNet\P11_OOP\TestLibrary\bin\Debug\net9.0\TestLibrary.pdb
+D:\Education\FunnyCode\Study\dotNet\P11_OOP\TestLibrary\obj\Debug\net9.0\TestLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\Education\FunnyCode\Study\dotNet\P11_OOP\TestLibrary\obj\Debug\net9.0\TestLibrary.AssemblyInfoInputs.cache
+D:\Education\FunnyCode\Study\dotNet\P11_OOP\TestLibrary\obj\Debug\net9.0\TestLibrary.AssemblyInfo.cs
+D:\Education\FunnyCode\Study\dotNet\P11_OOP\TestLibrary\obj\Debug\net9.0\TestLibrary.csproj.CoreCompileInputs.cache
+D:\Education\FunnyCode\Study\dotNet\P11_OOP\TestLibrary\obj\Debug\net9.0\TestLibrary.dll
+D:\Education\FunnyCode\Study\dotNet\P11_OOP\TestLibrary\obj\Debug\net9.0\refint\TestLibrary.dll
+D:\Education\FunnyCode\Study\dotNet\P11_OOP\TestLibrary\obj\Debug\net9.0\TestLibrary.pdb
+D:\Education\FunnyCode\Study\dotNet\P11_OOP\TestLibrary\obj\Debug\net9.0\ref\TestLibrary.dll

@@ -1,0 +1,14 @@
+D:\FunnyCode\Study\dotNet\P9Lambda\Lambda\obj\Debug\net9.0\Lambda.GeneratedMSBuildEditorConfig.editorconfig
+D:\FunnyCode\Study\dotNet\P9Lambda\Lambda\obj\Debug\net9.0\Lambda.AssemblyInfoInputs.cache
+D:\FunnyCode\Study\dotNet\P9Lambda\Lambda\obj\Debug\net9.0\Lambda.AssemblyInfo.cs
+D:\FunnyCode\Study\dotNet\P9Lambda\Lambda\obj\Debug\net9.0\Lambda.csproj.CoreCompileInputs.cache
+D:\FunnyCode\Study\dotNet\P9Lambda\Lambda\bin\Debug\net9.0\Lambda.exe
+D:\FunnyCode\Study\dotNet\P9Lambda\Lambda\bin\Debug\net9.0\Lambda.deps.json
+D:\FunnyCode\Study\dotNet\P9Lambda\Lambda\bin\Debug\net9.0\Lambda.runtimeconfig.json
+D:\FunnyCode\Study\dotNet\P9Lambda\Lambda\bin\Debug\net9.0\Lambda.dll
+D:\FunnyCode\Study\dotNet\P9Lambda\Lambda\bin\Debug\net9.0\Lambda.pdb
+D:\FunnyCode\Study\dotNet\P9Lambda\Lambda\obj\Debug\net9.0\Lambda.dll
+D:\FunnyCode\Study\dotNet\P9Lambda\Lambda\obj\Debug\net9.0\refint\Lambda.dll
+D:\FunnyCode\Study\dotNet\P9Lambda\Lambda\obj\Debug\net9.0\Lambda.pdb
+D:\FunnyCode\Study\dotNet\P9Lambda\Lambda\obj\Debug\net9.0\Lambda.genruntimeconfig.cache
+D:\FunnyCode\Study\dotNet\P9Lambda\Lambda\obj\Debug\net9.0\ref\Lambda.dll

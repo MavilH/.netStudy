@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\FunnyCode\\Study\\dotNet\\OOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F0744514-EC1F-42DC-B304-AF48260271CD}|Method\\Method.csproj|d:\\funnycode\\study\\dotnet\\oop\\method\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0744514-EC1F-42DC-B304-AF48260271CD}|Method\\Method.csproj|solutionrelative:method\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0744514-EC1F-42DC-B304-AF48260271CD}|Method\\Method.csproj|d:\\funnycode\\study\\dotnet\\oop\\method\\myclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0744514-EC1F-42DC-B304-AF48260271CD}|Method\\Method.csproj|solutionrelative:method\\myclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0744514-EC1F-42DC-B304-AF48260271CD}|Method\\Method.csproj|d:\\funnycode\\study\\dotnet\\oop\\method\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0744514-EC1F-42DC-B304-AF48260271CD}|Method\\Method.csproj|solutionrelative:method\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Test.cs",
+              "DocumentMoniker": "D:\\FunnyCode\\Study\\dotNet\\OOP\\Method\\Test.cs",
+              "RelativeDocumentMoniker": "Method\\Test.cs",
+              "ToolTip": "D:\\FunnyCode\\Study\\dotNet\\OOP\\Method\\Test.cs",
+              "RelativeToolTip": "Method\\Test.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:56:02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyClass.cs",
+              "DocumentMoniker": "D:\\FunnyCode\\Study\\dotNet\\OOP\\Method\\MyClass.cs",
+              "RelativeDocumentMoniker": "Method\\MyClass.cs",
+              "ToolTip": "D:\\FunnyCode\\Study\\dotNet\\OOP\\Method\\MyClass.cs",
+              "RelativeToolTip": "Method\\MyClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:42:11.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\FunnyCode\\Study\\dotNet\\OOP\\Method\\Program.cs",
+              "RelativeDocumentMoniker": "Method\\Program.cs",
+              "ToolTip": "D:\\FunnyCode\\Study\\dotNet\\OOP\\Method\\Program.cs",
+              "RelativeToolTip": "Method\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:11:11.746Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

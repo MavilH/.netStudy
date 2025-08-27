@@ -1,0 +1,14 @@
+D:\FunnyCode\Study\dotNet\B7StreamAndFile\ndir\bin\Debug\net9.0\ndir.exe
+D:\FunnyCode\Study\dotNet\B7StreamAndFile\ndir\bin\Debug\net9.0\ndir.deps.json
+D:\FunnyCode\Study\dotNet\B7StreamAndFile\ndir\bin\Debug\net9.0\ndir.runtimeconfig.json
+D:\FunnyCode\Study\dotNet\B7StreamAndFile\ndir\bin\Debug\net9.0\ndir.dll
+D:\FunnyCode\Study\dotNet\B7StreamAndFile\ndir\bin\Debug\net9.0\ndir.pdb
+D:\FunnyCode\Study\dotNet\B7StreamAndFile\ndir\obj\Debug\net9.0\ndir.GeneratedMSBuildEditorConfig.editorconfig
+D:\FunnyCode\Study\dotNet\B7StreamAndFile\ndir\obj\Debug\net9.0\ndir.AssemblyInfoInputs.cache
+D:\FunnyCode\Study\dotNet\B7StreamAndFile\ndir\obj\Debug\net9.0\ndir.AssemblyInfo.cs
+D:\FunnyCode\Study\dotNet\B7StreamAndFile\ndir\obj\Debug\net9.0\ndir.csproj.CoreCompileInputs.cache
+D:\FunnyCode\Study\dotNet\B7StreamAndFile\ndir\obj\Debug\net9.0\ndir.dll
+D:\FunnyCode\Study\dotNet\B7StreamAndFile\ndir\obj\Debug\net9.0\refint\ndir.dll
+D:\FunnyCode\Study\dotNet\B7StreamAndFile\ndir\obj\Debug\net9.0\ndir.pdb
+D:\FunnyCode\Study\dotNet\B7StreamAndFile\ndir\obj\Debug\net9.0\ndir.genruntimeconfig.cache
+D:\FunnyCode\Study\dotNet\B7StreamAndFile\ndir\obj\Debug\net9.0\ref\ndir.dll

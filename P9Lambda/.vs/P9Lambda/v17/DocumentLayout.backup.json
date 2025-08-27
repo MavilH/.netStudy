@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\FunnyCode\\Study\\dotNet\\P9Lambda\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{30F5D7FC-81CE-453C-8D34-3E1D2531C579}|Lambda\\Lambda.csproj|d:\\funnycode\\study\\dotnet\\p9lambda\\lambda\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F5D7FC-81CE-453C-8D34-3E1D2531C579}|Lambda\\Lambda.csproj|solutionrelative:lambda\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\FunnyCode\\Study\\dotNet\\P9Lambda\\Lambda\\Program.cs",
+              "RelativeDocumentMoniker": "Lambda\\Program.cs",
+              "ToolTip": "D:\\FunnyCode\\Study\\dotNet\\P9Lambda\\Lambda\\Program.cs",
+              "RelativeToolTip": "Lambda\\Program.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAowD8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T07:57:02.58Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

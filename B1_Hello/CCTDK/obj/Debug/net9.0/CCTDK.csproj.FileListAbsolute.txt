@@ -1,0 +1,14 @@
+D:\FunnyCode\Study\dotNet\B1_Hello\CCTDK\bin\Debug\net9.0\CCTDK.exe
+D:\FunnyCode\Study\dotNet\B1_Hello\CCTDK\bin\Debug\net9.0\CCTDK.deps.json
+D:\FunnyCode\Study\dotNet\B1_Hello\CCTDK\bin\Debug\net9.0\CCTDK.runtimeconfig.json
+D:\FunnyCode\Study\dotNet\B1_Hello\CCTDK\bin\Debug\net9.0\CCTDK.dll
+D:\FunnyCode\Study\dotNet\B1_Hello\CCTDK\bin\Debug\net9.0\CCTDK.pdb
+D:\FunnyCode\Study\dotNet\B1_Hello\CCTDK\obj\Debug\net9.0\CCTDK.GeneratedMSBuildEditorConfig.editorconfig
+D:\FunnyCode\Study\dotNet\B1_Hello\CCTDK\obj\Debug\net9.0\CCTDK.AssemblyInfoInputs.cache
+D:\FunnyCode\Study\dotNet\B1_Hello\CCTDK\obj\Debug\net9.0\CCTDK.AssemblyInfo.cs
+D:\FunnyCode\Study\dotNet\B1_Hello\CCTDK\obj\Debug\net9.0\CCTDK.csproj.CoreCompileInputs.cache
+D:\FunnyCode\Study\dotNet\B1_Hello\CCTDK\obj\Debug\net9.0\CCTDK.dll
+D:\FunnyCode\Study\dotNet\B1_Hello\CCTDK\obj\Debug\net9.0\refint\CCTDK.dll
+D:\FunnyCode\Study\dotNet\B1_Hello\CCTDK\obj\Debug\net9.0\CCTDK.pdb
+D:\FunnyCode\Study\dotNet\B1_Hello\CCTDK\obj\Debug\net9.0\CCTDK.genruntimeconfig.cache
+D:\FunnyCode\Study\dotNet\B1_Hello\CCTDK\obj\Debug\net9.0\ref\CCTDK.dll

@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\FunnyCode\\Study\\dotNet\\P10LINQ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{46CF5C98-9FB7-4FF0-BB8C-C6CB1D09C19E}|LINQ2\\LINQ2.csproj|d:\\funnycode\\study\\dotnet\\p10linq\\linq2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46CF5C98-9FB7-4FF0-BB8C-C6CB1D09C19E}|LINQ2\\LINQ2.csproj|solutionrelative:linq2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CF5C98-9FB7-4FF0-BB8C-C6CB1D09C19E}|LINQ2\\LINQ2.csproj|d:\\funnycode\\study\\dotnet\\p10linq\\linq2\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46CF5C98-9FB7-4FF0-BB8C-C6CB1D09C19E}|LINQ2\\LINQ2.csproj|solutionrelative:linq2\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{064D6237-ED14-4F00-A88D-A8D539971F2C}|LINQ\\LINQ.csproj|d:\\funnycode\\study\\dotnet\\p10linq\\linq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{064D6237-ED14-4F00-A88D-A8D539971F2C}|LINQ\\LINQ.csproj|solutionrelative:linq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\FunnyCode\\Study\\dotNet\\P10LINQ\\LINQ2\\Student.cs",
+              "RelativeDocumentMoniker": "LINQ2\\Student.cs",
+              "ToolTip": "D:\\FunnyCode\\Study\\dotNet\\P10LINQ\\LINQ2\\Student.cs",
+              "RelativeToolTip": "LINQ2\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T09:52:22.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\FunnyCode\\Study\\dotNet\\P10LINQ\\LINQ2\\Program.cs",
+              "RelativeDocumentMoniker": "LINQ2\\Program.cs",
+              "ToolTip": "D:\\FunnyCode\\Study\\dotNet\\P10LINQ\\LINQ2\\Program.cs",
+              "RelativeToolTip": "LINQ2\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwB4AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T09:52:11.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\FunnyCode\\Study\\dotNet\\P10LINQ\\LINQ\\Program.cs",
+              "RelativeDocumentMoniker": "LINQ\\Program.cs",
+              "ToolTip": "D:\\FunnyCode\\Study\\dotNet\\P10LINQ\\LINQ\\Program.cs",
+              "RelativeToolTip": "LINQ\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwDQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T09:04:31.685Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Polymorphims", "Polymorphims\Polymorphims.csproj", "{3404F2F2-1FA7-4856-92B7-EECB56558661}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassLibrary1", "ClassLibrary1\ClassLibrary1.csproj", "{433B7BBB-BD58-4D24-A4B0-AF883C06DB57}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3404F2F2-1FA7-4856-92B7-EECB56558661}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3404F2F2-1FA7-4856-92B7-EECB56558661}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3404F2F2-1FA7-4856-92B7-EECB56558661}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3404F2F2-1FA7-4856-92B7-EECB56558661}.Release|Any CPU.Build.0 = Release|Any CPU
+		{433B7BBB-BD58-4D24-A4B0-AF883C06DB57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{433B7BBB-BD58-4D24-A4B0-AF883C06DB57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{433B7BBB-BD58-4D24-A4B0-AF883C06DB57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{433B7BBB-BD58-4D24-A4B0-AF883C06DB57}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1E5F049E-38E6-4E28-8159-4A8A3FC2EC08}
+	EndGlobalSection
+EndGlobal

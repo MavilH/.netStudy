@@ -1,0 +1,15 @@
+D:\FunnyCode\Study\dotNet\P8Collection\Collection\bin\Debug\net9.0\Collection.exe
+D:\FunnyCode\Study\dotNet\P8Collection\Collection\bin\Debug\net9.0\Collection.deps.json
+D:\FunnyCode\Study\dotNet\P8Collection\Collection\bin\Debug\net9.0\Collection.runtimeconfig.json
+D:\FunnyCode\Study\dotNet\P8Collection\Collection\bin\Debug\net9.0\Collection.dll
+D:\FunnyCode\Study\dotNet\P8Collection\Collection\bin\Debug\net9.0\Collection.pdb
+D:\FunnyCode\Study\dotNet\P8Collection\Collection\obj\Debug\net9.0\Collection.GeneratedMSBuildEditorConfig.editorconfig
+D:\FunnyCode\Study\dotNet\P8Collection\Collection\obj\Debug\net9.0\Collection.AssemblyInfoInputs.cache
+D:\FunnyCode\Study\dotNet\P8Collection\Collection\obj\Debug\net9.0\Collection.AssemblyInfo.cs
+D:\FunnyCode\Study\dotNet\P8Collection\Collection\obj\Debug\net9.0\Collection.csproj.CoreCompileInputs.cache
+D:\FunnyCode\Study\dotNet\P8Collection\Collection\obj\Debug\net9.0\Collection.dll
+D:\FunnyCode\Study\dotNet\P8Collection\Collection\obj\Debug\net9.0\refint\Collection.dll
+D:\FunnyCode\Study\dotNet\P8Collection\Collection\obj\Debug\net9.0\Collection.pdb
+D:\FunnyCode\Study\dotNet\P8Collection\Collection\obj\Debug\net9.0\Collection.genruntimeconfig.cache
+D:\FunnyCode\Study\dotNet\P8Collection\Collection\obj\Debug\net9.0\ref\Collection.dll
+D:\FunnyCode\Study\dotNet\P8Collection\Collection\bin\Debug\net9.0\Input.txt

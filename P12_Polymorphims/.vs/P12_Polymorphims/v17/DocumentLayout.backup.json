@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Education\\FunnyCode\\Study\\dotNet\\P12_Polymorphims\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3404F2F2-1FA7-4856-92B7-EECB56558661}|Polymorphims\\Polymorphims.csproj|d:\\education\\funnycode\\study\\dotnet\\p12_polymorphims\\polymorphims\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3404F2F2-1FA7-4856-92B7-EECB56558661}|Polymorphims\\Polymorphims.csproj|solutionrelative:polymorphims\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{433B7BBB-BD58-4D24-A4B0-AF883C06DB57}|ClassLibrary1\\ClassLibrary1.csproj|d:\\education\\funnycode\\study\\dotnet\\p12_polymorphims\\classlibrary1\\fish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{433B7BBB-BD58-4D24-A4B0-AF883C06DB57}|ClassLibrary1\\ClassLibrary1.csproj|solutionrelative:classlibrary1\\fish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{433B7BBB-BD58-4D24-A4B0-AF883C06DB57}|ClassLibrary1\\ClassLibrary1.csproj|d:\\education\\funnycode\\study\\dotnet\\p12_polymorphims\\classlibrary1\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{433B7BBB-BD58-4D24-A4B0-AF883C06DB57}|ClassLibrary1\\ClassLibrary1.csproj|solutionrelative:classlibrary1\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{433B7BBB-BD58-4D24-A4B0-AF883C06DB57}|ClassLibrary1\\ClassLibrary1.csproj|d:\\education\\funnycode\\study\\dotnet\\p12_polymorphims\\classlibrary1\\bird.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{433B7BBB-BD58-4D24-A4B0-AF883C06DB57}|ClassLibrary1\\ClassLibrary1.csproj|solutionrelative:classlibrary1\\bird.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{433B7BBB-BD58-4D24-A4B0-AF883C06DB57}|ClassLibrary1\\ClassLibrary1.csproj|d:\\education\\funnycode\\study\\dotnet\\p12_polymorphims\\classlibrary1\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{433B7BBB-BD58-4D24-A4B0-AF883C06DB57}|ClassLibrary1\\ClassLibrary1.csproj|solutionrelative:classlibrary1\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3404F2F2-1FA7-4856-92B7-EECB56558661}|Polymorphims\\Polymorphims.csproj|d:\\education\\funnycode\\study\\dotnet\\p12_polymorphims\\polymorphims\\polymorphims.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3404F2F2-1FA7-4856-92B7-EECB56558661}|Polymorphims\\Polymorphims.csproj|solutionrelative:polymorphims\\polymorphims.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Animal.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\dotNet\\P12_Polymorphims\\ClassLibrary1\\Animal.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1\\Animal.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\dotNet\\P12_Polymorphims\\ClassLibrary1\\Animal.cs",
+              "RelativeToolTip": "ClassLibrary1\\Animal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T02:58:52.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Fish.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\dotNet\\P12_Polymorphims\\ClassLibrary1\\Fish.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1\\Fish.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\dotNet\\P12_Polymorphims\\ClassLibrary1\\Fish.cs",
+              "RelativeToolTip": "ClassLibrary1\\Fish.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T02:58:32.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Polymorphims",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\dotNet\\P12_Polymorphims\\Polymorphims\\Polymorphims.csproj",
+              "RelativeDocumentMoniker": "Polymorphims\\Polymorphims.csproj",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\dotNet\\P12_Polymorphims\\Polymorphims\\Polymorphims.csproj",
+              "RelativeToolTip": "Polymorphims\\Polymorphims.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-27T02:58:31.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dog.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\dotNet\\P12_Polymorphims\\ClassLibrary1\\Dog.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1\\Dog.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\dotNet\\P12_Polymorphims\\ClassLibrary1\\Dog.cs",
+              "RelativeToolTip": "ClassLibrary1\\Dog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T02:58:28.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Bird.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\dotNet\\P12_Polymorphims\\ClassLibrary1\\Bird.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1\\Bird.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\dotNet\\P12_Polymorphims\\ClassLibrary1\\Bird.cs",
+              "RelativeToolTip": "ClassLibrary1\\Bird.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T02:58:18.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\dotNet\\P12_Polymorphims\\Polymorphims\\Program.cs",
+              "RelativeDocumentMoniker": "Polymorphims\\Program.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\dotNet\\P12_Polymorphims\\Polymorphims\\Program.cs",
+              "RelativeToolTip": "Polymorphims\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowBsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T02:38:46.704Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

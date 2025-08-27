@@ -1,0 +1,14 @@
+D:\FunnyCode\Study\dotNet\B1_Hello\part3_array\bin\Debug\net9.0\part3_array.exe
+D:\FunnyCode\Study\dotNet\B1_Hello\part3_array\bin\Debug\net9.0\part3_array.deps.json
+D:\FunnyCode\Study\dotNet\B1_Hello\part3_array\bin\Debug\net9.0\part3_array.runtimeconfig.json
+D:\FunnyCode\Study\dotNet\B1_Hello\part3_array\bin\Debug\net9.0\part3_array.dll
+D:\FunnyCode\Study\dotNet\B1_Hello\part3_array\bin\Debug\net9.0\part3_array.pdb
+D:\FunnyCode\Study\dotNet\B1_Hello\part3_array\obj\Debug\net9.0\part3_array.GeneratedMSBuildEditorConfig.editorconfig
+D:\FunnyCode\Study\dotNet\B1_Hello\part3_array\obj\Debug\net9.0\part3_array.AssemblyInfoInputs.cache
+D:\FunnyCode\Study\dotNet\B1_Hello\part3_array\obj\Debug\net9.0\part3_array.AssemblyInfo.cs
+D:\FunnyCode\Study\dotNet\B1_Hello\part3_array\obj\Debug\net9.0\part3_array.csproj.CoreCompileInputs.cache
+D:\FunnyCode\Study\dotNet\B1_Hello\part3_array\obj\Debug\net9.0\part3_array.dll
+D:\FunnyCode\Study\dotNet\B1_Hello\part3_array\obj\Debug\net9.0\refint\part3_array.dll
+D:\FunnyCode\Study\dotNet\B1_Hello\part3_array\obj\Debug\net9.0\part3_array.pdb
+D:\FunnyCode\Study\dotNet\B1_Hello\part3_array\obj\Debug\net9.0\part3_array.genruntimeconfig.cache
+D:\FunnyCode\Study\dotNet\B1_Hello\part3_array\obj\Debug\net9.0\ref\part3_array.dll

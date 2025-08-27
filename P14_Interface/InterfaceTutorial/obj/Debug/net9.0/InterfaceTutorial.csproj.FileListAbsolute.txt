@@ -1,0 +1,14 @@
+D:\Education\FunnyCode\Study\dotNet\P14_Interface\InterfaceTutorial\bin\Debug\net9.0\InterfaceTutorial.exe
+D:\Education\FunnyCode\Study\dotNet\P14_Interface\InterfaceTutorial\bin\Debug\net9.0\InterfaceTutorial.deps.json
+D:\Education\FunnyCode\Study\dotNet\P14_Interface\InterfaceTutorial\bin\Debug\net9.0\InterfaceTutorial.runtimeconfig.json
+D:\Education\FunnyCode\Study\dotNet\P14_Interface\InterfaceTutorial\bin\Debug\net9.0\InterfaceTutorial.dll
+D:\Education\FunnyCode\Study\dotNet\P14_Interface\InterfaceTutorial\bin\Debug\net9.0\InterfaceTutorial.pdb
+D:\Education\FunnyCode\Study\dotNet\P14_Interface\InterfaceTutorial\obj\Debug\net9.0\InterfaceTutorial.GeneratedMSBuildEditorConfig.editorconfig
+D:\Education\FunnyCode\Study\dotNet\P14_Interface\InterfaceTutorial\obj\Debug\net9.0\InterfaceTutorial.AssemblyInfoInputs.cache
+D:\Education\FunnyCode\Study\dotNet\P14_Interface\InterfaceTutorial\obj\Debug\net9.0\InterfaceTutorial.AssemblyInfo.cs
+D:\Education\FunnyCode\Study\dotNet\P14_Interface\InterfaceTutorial\obj\Debug\net9.0\InterfaceTutorial.csproj.CoreCompileInputs.cache
+D:\Education\FunnyCode\Study\dotNet\P14_Interface\InterfaceTutorial\obj\Debug\net9.0\InterfaceTutorial.dll
+D:\Education\FunnyCode\Study\dotNet\P14_Interface\InterfaceTutorial\obj\Debug\net9.0\refint\InterfaceTutorial.dll
+D:\Education\FunnyCode\Study\dotNet\P14_Interface\InterfaceTutorial\obj\Debug\net9.0\InterfaceTutorial.pdb
+D:\Education\FunnyCode\Study\dotNet\P14_Interface\InterfaceTutorial\obj\Debug\net9.0\InterfaceTutorial.genruntimeconfig.cache
+D:\Education\FunnyCode\Study\dotNet\P14_Interface\InterfaceTutorial\obj\Debug\net9.0\ref\InterfaceTutorial.dll

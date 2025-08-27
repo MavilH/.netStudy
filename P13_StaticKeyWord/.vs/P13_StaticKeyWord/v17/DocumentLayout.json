@@ -1,0 +1,157 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Education\\FunnyCode\\Study\\dotNet\\P13_StaticKeyWord\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA69DA06-A04E-4E72-B40A-BC8FFFE9ECA9}|StaticKeyWord_\\StaticKeyWord_.csproj|d:\\education\\funnycode\\study\\dotnet\\p13_statickeyword\\statickeyword_\\lazy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA69DA06-A04E-4E72-B40A-BC8FFFE9ECA9}|StaticKeyWord_\\StaticKeyWord_.csproj|solutionrelative:statickeyword_\\lazy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA69DA06-A04E-4E72-B40A-BC8FFFE9ECA9}|StaticKeyWord_\\StaticKeyWord_.csproj|d:\\education\\funnycode\\study\\dotnet\\p13_statickeyword\\statickeyword_\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA69DA06-A04E-4E72-B40A-BC8FFFE9ECA9}|StaticKeyWord_\\StaticKeyWord_.csproj|solutionrelative:statickeyword_\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA69DA06-A04E-4E72-B40A-BC8FFFE9ECA9}|StaticKeyWord_\\StaticKeyWord_.csproj|d:\\education\\funnycode\\study\\dotnet\\p13_statickeyword\\statickeyword_\\personext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA69DA06-A04E-4E72-B40A-BC8FFFE9ECA9}|StaticKeyWord_\\StaticKeyWord_.csproj|solutionrelative:statickeyword_\\personext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA69DA06-A04E-4E72-B40A-BC8FFFE9ECA9}|StaticKeyWord_\\StaticKeyWord_.csproj|d:\\education\\funnycode\\study\\dotnet\\p13_statickeyword\\statickeyword_\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA69DA06-A04E-4E72-B40A-BC8FFFE9ECA9}|StaticKeyWord_\\StaticKeyWord_.csproj|solutionrelative:statickeyword_\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA69DA06-A04E-4E72-B40A-BC8FFFE9ECA9}|StaticKeyWord_\\StaticKeyWord_.csproj|d:\\education\\funnycode\\study\\dotnet\\p13_statickeyword\\statickeyword_\\singleturn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA69DA06-A04E-4E72-B40A-BC8FFFE9ECA9}|StaticKeyWord_\\StaticKeyWord_.csproj|solutionrelative:statickeyword_\\singleturn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA69DA06-A04E-4E72-B40A-BC8FFFE9ECA9}|StaticKeyWord_\\StaticKeyWord_.csproj|d:\\education\\funnycode\\study\\dotnet\\p13_statickeyword\\statickeyword_\\staticclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA69DA06-A04E-4E72-B40A-BC8FFFE9ECA9}|StaticKeyWord_\\StaticKeyWord_.csproj|solutionrelative:statickeyword_\\staticclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA69DA06-A04E-4E72-B40A-BC8FFFE9ECA9}|StaticKeyWord_\\StaticKeyWord_.csproj|d:\\education\\funnycode\\study\\dotnet\\p13_statickeyword\\statickeyword_\\requireandnull.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA69DA06-A04E-4E72-B40A-BC8FFFE9ECA9}|StaticKeyWord_\\StaticKeyWord_.csproj|solutionrelative:statickeyword_\\requireandnull.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA69DA06-A04E-4E72-B40A-BC8FFFE9ECA9}|StaticKeyWord_\\StaticKeyWord_.csproj|d:\\education\\funnycode\\study\\dotnet\\p13_statickeyword\\statickeyword_\\c.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA69DA06-A04E-4E72-B40A-BC8FFFE9ECA9}|StaticKeyWord_\\StaticKeyWord_.csproj|solutionrelative:statickeyword_\\c.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "C.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\dotNet\\P13_StaticKeyWord\\StaticKeyWord_\\C.cs",
+              "RelativeDocumentMoniker": "StaticKeyWord_\\C.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\dotNet\\P13_StaticKeyWord\\StaticKeyWord_\\C.cs",
+              "RelativeToolTip": "StaticKeyWord_\\C.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T03:16:19.892Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Lazy.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\dotNet\\P13_StaticKeyWord\\StaticKeyWord_\\Lazy.cs",
+              "RelativeDocumentMoniker": "StaticKeyWord_\\Lazy.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\dotNet\\P13_StaticKeyWord\\StaticKeyWord_\\Lazy.cs",
+              "RelativeToolTip": "StaticKeyWord_\\Lazy.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAswBsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T05:11:15.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SingleTurn.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\dotNet\\P13_StaticKeyWord\\StaticKeyWord_\\SingleTurn.cs",
+              "RelativeDocumentMoniker": "StaticKeyWord_\\SingleTurn.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\dotNet\\P13_StaticKeyWord\\StaticKeyWord_\\SingleTurn.cs",
+              "RelativeToolTip": "StaticKeyWord_\\SingleTurn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T05:04:21.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PersonExt.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\dotNet\\P13_StaticKeyWord\\StaticKeyWord_\\PersonExt.cs",
+              "RelativeDocumentMoniker": "StaticKeyWord_\\PersonExt.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\dotNet\\P13_StaticKeyWord\\StaticKeyWord_\\PersonExt.cs",
+              "RelativeToolTip": "StaticKeyWord_\\PersonExt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T04:28:17.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Person.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\dotNet\\P13_StaticKeyWord\\StaticKeyWord_\\Person.cs",
+              "RelativeDocumentMoniker": "StaticKeyWord_\\Person.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\dotNet\\P13_StaticKeyWord\\StaticKeyWord_\\Person.cs",
+              "RelativeToolTip": "StaticKeyWord_\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T04:27:22.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RequireAndNull.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\dotNet\\P13_StaticKeyWord\\StaticKeyWord_\\RequireAndNull.cs",
+              "RelativeDocumentMoniker": "StaticKeyWord_\\RequireAndNull.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\dotNet\\P13_StaticKeyWord\\StaticKeyWord_\\RequireAndNull.cs",
+              "RelativeToolTip": "StaticKeyWord_\\RequireAndNull.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T04:17:48.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StaticClass.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\dotNet\\P13_StaticKeyWord\\StaticKeyWord_\\StaticClass.cs",
+              "RelativeDocumentMoniker": "StaticKeyWord_\\StaticClass.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\dotNet\\P13_StaticKeyWord\\StaticKeyWord_\\StaticClass.cs",
+              "RelativeToolTip": "StaticKeyWord_\\StaticClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T04:15:02.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\dotNet\\P13_StaticKeyWord\\StaticKeyWord_\\Program.cs",
+              "RelativeDocumentMoniker": "StaticKeyWord_\\Program.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\dotNet\\P13_StaticKeyWord\\StaticKeyWord_\\Program.cs",
+              "RelativeToolTip": "StaticKeyWord_\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwB4AAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T03:11:18.247Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
