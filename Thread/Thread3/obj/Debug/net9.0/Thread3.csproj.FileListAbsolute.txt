@@ -1,0 +1,15 @@
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread3\bin\Debug\net9.0\Thread3.exe
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread3\bin\Debug\net9.0\Thread3.deps.json
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread3\bin\Debug\net9.0\Thread3.runtimeconfig.json
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread3\bin\Debug\net9.0\Thread3.dll
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread3\bin\Debug\net9.0\Thread3.pdb
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread3\obj\Debug\net9.0\Thread3.GeneratedMSBuildEditorConfig.editorconfig
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread3\obj\Debug\net9.0\Thread3.AssemblyInfoInputs.cache
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread3\obj\Debug\net9.0\Thread3.AssemblyInfo.cs
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread3\obj\Debug\net9.0\Thread3.csproj.CoreCompileInputs.cache
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread3\obj\Debug\net9.0\Thread3.sourcelink.json
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread3\obj\Debug\net9.0\Thread3.dll
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread3\obj\Debug\net9.0\refint\Thread3.dll
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread3\obj\Debug\net9.0\Thread3.pdb
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread3\obj\Debug\net9.0\Thread3.genruntimeconfig.cache
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread3\obj\Debug\net9.0\ref\Thread3.dll

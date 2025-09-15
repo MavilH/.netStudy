@@ -1,0 +1,15 @@
+D:\Education\FunnyCode\Study\dotNet\Dependency_Injection\Program\bin\Debug\net9.0\Program.exe
+D:\Education\FunnyCode\Study\dotNet\Dependency_Injection\Program\bin\Debug\net9.0\Program.deps.json
+D:\Education\FunnyCode\Study\dotNet\Dependency_Injection\Program\bin\Debug\net9.0\Program.runtimeconfig.json
+D:\Education\FunnyCode\Study\dotNet\Dependency_Injection\Program\bin\Debug\net9.0\Program.dll
+D:\Education\FunnyCode\Study\dotNet\Dependency_Injection\Program\bin\Debug\net9.0\Program.pdb
+D:\Education\FunnyCode\Study\dotNet\Dependency_Injection\Program\obj\Debug\net9.0\Program.GeneratedMSBuildEditorConfig.editorconfig
+D:\Education\FunnyCode\Study\dotNet\Dependency_Injection\Program\obj\Debug\net9.0\Program.AssemblyInfoInputs.cache
+D:\Education\FunnyCode\Study\dotNet\Dependency_Injection\Program\obj\Debug\net9.0\Program.AssemblyInfo.cs
+D:\Education\FunnyCode\Study\dotNet\Dependency_Injection\Program\obj\Debug\net9.0\Program.csproj.CoreCompileInputs.cache
+D:\Education\FunnyCode\Study\dotNet\Dependency_Injection\Program\obj\Debug\net9.0\Program.sourcelink.json
+D:\Education\FunnyCode\Study\dotNet\Dependency_Injection\Program\obj\Debug\net9.0\Program.dll
+D:\Education\FunnyCode\Study\dotNet\Dependency_Injection\Program\obj\Debug\net9.0\refint\Program.dll
+D:\Education\FunnyCode\Study\dotNet\Dependency_Injection\Program\obj\Debug\net9.0\Program.pdb
+D:\Education\FunnyCode\Study\dotNet\Dependency_Injection\Program\obj\Debug\net9.0\Program.genruntimeconfig.cache
+D:\Education\FunnyCode\Study\dotNet\Dependency_Injection\Program\obj\Debug\net9.0\ref\Program.dll

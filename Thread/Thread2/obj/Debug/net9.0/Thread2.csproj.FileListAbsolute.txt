@@ -1,0 +1,15 @@
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread2\bin\Debug\net9.0\Thread2.exe
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread2\bin\Debug\net9.0\Thread2.deps.json
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread2\bin\Debug\net9.0\Thread2.runtimeconfig.json
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread2\bin\Debug\net9.0\Thread2.dll
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread2\bin\Debug\net9.0\Thread2.pdb
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread2\obj\Debug\net9.0\Thread2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread2\obj\Debug\net9.0\Thread2.AssemblyInfoInputs.cache
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread2\obj\Debug\net9.0\Thread2.AssemblyInfo.cs
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread2\obj\Debug\net9.0\Thread2.csproj.CoreCompileInputs.cache
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread2\obj\Debug\net9.0\Thread2.sourcelink.json
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread2\obj\Debug\net9.0\Thread2.dll
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread2\obj\Debug\net9.0\refint\Thread2.dll
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread2\obj\Debug\net9.0\Thread2.pdb
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread2\obj\Debug\net9.0\Thread2.genruntimeconfig.cache
+D:\Education\FunnyCode\Study\dotNet\Thread\Thread2\obj\Debug\net9.0\ref\Thread2.dll

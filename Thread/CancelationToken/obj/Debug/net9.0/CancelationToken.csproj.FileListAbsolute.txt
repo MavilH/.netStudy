@@ -1,0 +1,15 @@
+D:\Education\FunnyCode\Study\dotNet\Thread\CancelationToken\bin\Debug\net9.0\CancelationToken.exe
+D:\Education\FunnyCode\Study\dotNet\Thread\CancelationToken\bin\Debug\net9.0\CancelationToken.deps.json
+D:\Education\FunnyCode\Study\dotNet\Thread\CancelationToken\bin\Debug\net9.0\CancelationToken.runtimeconfig.json
+D:\Education\FunnyCode\Study\dotNet\Thread\CancelationToken\bin\Debug\net9.0\CancelationToken.dll
+D:\Education\FunnyCode\Study\dotNet\Thread\CancelationToken\bin\Debug\net9.0\CancelationToken.pdb
+D:\Education\FunnyCode\Study\dotNet\Thread\CancelationToken\obj\Debug\net9.0\CancelationToken.GeneratedMSBuildEditorConfig.editorconfig
+D:\Education\FunnyCode\Study\dotNet\Thread\CancelationToken\obj\Debug\net9.0\CancelationToken.AssemblyInfoInputs.cache
+D:\Education\FunnyCode\Study\dotNet\Thread\CancelationToken\obj\Debug\net9.0\CancelationToken.AssemblyInfo.cs
+D:\Education\FunnyCode\Study\dotNet\Thread\CancelationToken\obj\Debug\net9.0\CancelationToken.csproj.CoreCompileInputs.cache
+D:\Education\FunnyCode\Study\dotNet\Thread\CancelationToken\obj\Debug\net9.0\CancelationToken.sourcelink.json
+D:\Education\FunnyCode\Study\dotNet\Thread\CancelationToken\obj\Debug\net9.0\CancelationToken.dll
+D:\Education\FunnyCode\Study\dotNet\Thread\CancelationToken\obj\Debug\net9.0\refint\CancelationToken.dll
+D:\Education\FunnyCode\Study\dotNet\Thread\CancelationToken\obj\Debug\net9.0\CancelationToken.pdb
+D:\Education\FunnyCode\Study\dotNet\Thread\CancelationToken\obj\Debug\net9.0\CancelationToken.genruntimeconfig.cache
+D:\Education\FunnyCode\Study\dotNet\Thread\CancelationToken\obj\Debug\net9.0\ref\CancelationToken.dll

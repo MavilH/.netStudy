@@ -1,0 +1,15 @@
+D:\Education\FunnyCode\Study\dotNet\P34_Async\Async\bin\Debug\net9.0\Async.exe
+D:\Education\FunnyCode\Study\dotNet\P34_Async\Async\bin\Debug\net9.0\Async.deps.json
+D:\Education\FunnyCode\Study\dotNet\P34_Async\Async\bin\Debug\net9.0\Async.runtimeconfig.json
+D:\Education\FunnyCode\Study\dotNet\P34_Async\Async\bin\Debug\net9.0\Async.dll
+D:\Education\FunnyCode\Study\dotNet\P34_Async\Async\bin\Debug\net9.0\Async.pdb
+D:\Education\FunnyCode\Study\dotNet\P34_Async\Async\obj\Debug\net9.0\Async.GeneratedMSBuildEditorConfig.editorconfig
+D:\Education\FunnyCode\Study\dotNet\P34_Async\Async\obj\Debug\net9.0\Async.AssemblyInfoInputs.cache
+D:\Education\FunnyCode\Study\dotNet\P34_Async\Async\obj\Debug\net9.0\Async.AssemblyInfo.cs
+D:\Education\FunnyCode\Study\dotNet\P34_Async\Async\obj\Debug\net9.0\Async.csproj.CoreCompileInputs.cache
+D:\Education\FunnyCode\Study\dotNet\P34_Async\Async\obj\Debug\net9.0\Async.sourcelink.json
+D:\Education\FunnyCode\Study\dotNet\P34_Async\Async\obj\Debug\net9.0\Async.dll
+D:\Education\FunnyCode\Study\dotNet\P34_Async\Async\obj\Debug\net9.0\refint\Async.dll
+D:\Education\FunnyCode\Study\dotNet\P34_Async\Async\obj\Debug\net9.0\Async.pdb
+D:\Education\FunnyCode\Study\dotNet\P34_Async\Async\obj\Debug\net9.0\Async.genruntimeconfig.cache
+D:\Education\FunnyCode\Study\dotNet\P34_Async\Async\obj\Debug\net9.0\ref\Async.dll

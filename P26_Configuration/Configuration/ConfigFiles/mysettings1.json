@@ -1,0 +1,7 @@
+{
+  "SampleConfig": {
+    "StringConfig": "Value2",
+    "IntegerConfig": 1000,
+    "BoolConfig": false
+  }
+}

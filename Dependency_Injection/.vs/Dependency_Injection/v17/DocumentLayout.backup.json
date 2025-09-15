@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Education\\FunnyCode\\Study\\dotNet\\Dependency_Injection\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E3EE0A-A973-438E-A148-BFFEED933395}|Program\\Program.csproj|d:\\education\\funnycode\\study\\dotnet\\dependency_injection\\program\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7E3EE0A-A973-438E-A148-BFFEED933395}|Program\\Program.csproj|solutionrelative:program\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E3EE0A-A973-438E-A148-BFFEED933395}|Program\\Program.csproj|d:\\education\\funnycode\\study\\dotnet\\dependency_injection\\program\\study.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7E3EE0A-A973-438E-A148-BFFEED933395}|Program\\Program.csproj|solutionrelative:program\\study.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E3EE0A-A973-438E-A148-BFFEED933395}|Program\\Program.csproj|d:\\education\\funnycode\\study\\dotnet\\dependency_injection\\program\\boy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7E3EE0A-A973-438E-A148-BFFEED933395}|Program\\Program.csproj|solutionrelative:program\\boy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E3EE0A-A973-438E-A148-BFFEED933395}|Program\\Program.csproj|d:\\education\\funnycode\\study\\dotnet\\dependency_injection\\program\\girl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7E3EE0A-A973-438E-A148-BFFEED933395}|Program\\Program.csproj|solutionrelative:program\\girl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E3EE0A-A973-438E-A148-BFFEED933395}|Program\\Program.csproj|d:\\education\\funnycode\\study\\dotnet\\dependency_injection\\program\\istudyclub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7E3EE0A-A973-438E-A148-BFFEED933395}|Program\\Program.csproj|solutionrelative:program\\istudyclub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Study.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\dotNet\\Dependency_Injection\\Program\\Study.cs",
+              "RelativeDocumentMoniker": "Program\\Study.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\dotNet\\Dependency_Injection\\Program\\Study.cs",
+              "RelativeToolTip": "Program\\Study.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T04:44:16.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Girl.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\dotNet\\Dependency_Injection\\Program\\Girl.cs",
+              "RelativeDocumentMoniker": "Program\\Girl.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\dotNet\\Dependency_Injection\\Program\\Girl.cs",
+              "RelativeToolTip": "Program\\Girl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T04:42:44.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Boy.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\dotNet\\Dependency_Injection\\Program\\Boy.cs",
+              "RelativeDocumentMoniker": "Program\\Boy.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\dotNet\\Dependency_Injection\\Program\\Boy.cs",
+              "RelativeToolTip": "Program\\Boy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T04:40:59.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IStudyClub.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\dotNet\\Dependency_Injection\\Program\\IStudyClub.cs",
+              "RelativeDocumentMoniker": "Program\\IStudyClub.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\dotNet\\Dependency_Injection\\Program\\IStudyClub.cs",
+              "RelativeToolTip": "Program\\IStudyClub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T04:39:18.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\dotNet\\Dependency_Injection\\Program\\Program.cs",
+              "RelativeDocumentMoniker": "Program\\Program.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\dotNet\\Dependency_Injection\\Program\\Program.cs",
+              "RelativeToolTip": "Program\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwBwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T03:54:56.451Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

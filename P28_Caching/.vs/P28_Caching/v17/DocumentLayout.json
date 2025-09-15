@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Education\\FunnyCode\\Study\\dotNet\\P28_Caching\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BD11C3BD-0FD2-45B8-BD13-412C17CB3C7C}|Caching\\Caching.csproj|d:\\education\\funnycode\\study\\dotnet\\p28_caching\\caching\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD11C3BD-0FD2-45B8-BD13-412C17CB3C7C}|Caching\\Caching.csproj|solutionrelative:caching\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\dotNet\\P28_Caching\\Caching\\Program.cs",
+              "RelativeDocumentMoniker": "Caching\\Program.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\dotNet\\P28_Caching\\Caching\\Program.cs",
+              "RelativeToolTip": "Caching\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAowCYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T10:17:14.656Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

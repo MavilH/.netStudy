@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Education\\FunnyCode\\Study\\dotNet\\P21_UnitOfWork\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D4712CBE-0A0B-484C-A883-632AF0DD9477}|UnitOfWork\\UnitOfWork.csproj|d:\\education\\funnycode\\study\\dotnet\\p21_unitofwork\\unitofwork\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4712CBE-0A0B-484C-A883-632AF0DD9477}|UnitOfWork\\UnitOfWork.csproj|solutionrelative:unitofwork\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Education\\FunnyCode\\Study\\dotNet\\P21_UnitOfWork\\UnitOfWork\\Program.cs",
+              "RelativeDocumentMoniker": "UnitOfWork\\Program.cs",
+              "ToolTip": "D:\\Education\\FunnyCode\\Study\\dotNet\\P21_UnitOfWork\\UnitOfWork\\Program.cs",
+              "RelativeToolTip": "UnitOfWork\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:59:34.538Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
